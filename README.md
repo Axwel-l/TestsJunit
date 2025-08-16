@@ -19,7 +19,7 @@ Não há conexão com banco de dados real — os testes utilizam mocks para simu
 
     ClienteService, Contrato Service: Serviços que utilizam os DAOs
 
-— test/br/com/axwel/service/testes
+— test
 
     ClienteServiceTest, ContratoServiceTest: Testes unitários
 
